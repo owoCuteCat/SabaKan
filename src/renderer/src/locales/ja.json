@@ -1,0 +1,563 @@
+{
+  "common": {
+    "back": "戻る",
+    "next": "次へ",
+    "cancel": "キャンセル",
+    "retry": "もう一度"
+  },
+  "nav": {
+    "servers": "サーバー",
+    "noServers": "まだサーバーがありません",
+    "newServer": "新しいサーバー",
+    "settings": "アプリ設定"
+  },
+  "home": {
+    "title": "最初のサーバーを作ろう",
+    "body": "種類とバージョンを選ぶだけ。Java の準備やインストールは SabaKan がやります。",
+    "cta": "サーバーを作る",
+    "step1Title": "選ぶ",
+    "step1Body": "種類とバージョンを選ぶ",
+    "step2Title": "おまかせ",
+    "step2Body": "Java とサーバーを自動で準備",
+    "step3Title": "遊ぶ",
+    "step3Body": "アドレスを友達に送る"
+  },
+  "types": {
+    "vanilla": "バニラ",
+    "fabric": "Fabric",
+    "forge": "Forge",
+    "neoforge": "NeoForge"
+  },
+  "create": {
+    "step": "ステップ {{current}} / {{total}}",
+    "typeTitle": "どんなサーバーにしますか？",
+    "versionTitle": "バージョンを選んでください",
+    "detailsTitle": "サーバーの設定",
+    "eulaTitle": "最後に確認してください",
+    "creatingTitle": "サーバーを準備しています",
+    "vanillaDesc": "Mod なし。いつものマイクラ",
+    "fabricDesc": "軽めの Mod 向け。最新版への対応が早い",
+    "forgeDesc": "定番の大型 Mod 向け",
+    "neoforgeDesc": "新しめのバージョンの大型 Mod 向け",
+    "comingSoon": "近日対応",
+    "helpTitle": "どれを選べばいい？",
+    "helpBody": "遊びたい Mod の配布ページに「Fabric」「Forge」「NeoForge」のどれ用か書いてあります。Mod を使わないならバニラを選んでください。",
+    "loadingVersions": "バージョンの一覧を読み込んでいます…",
+    "versionLabel": "Minecraft のバージョン",
+    "versionHint": "遊ぶ人全員が、同じバージョンの Minecraft で参加する必要があります。",
+    "latest": "最新",
+    "defaultName": "マイサーバー",
+    "nameLabel": "サーバーの名前",
+    "ownerLabel": "あなたの Minecraft ID",
+    "ownerHint": "管理者（OP）になり、ホワイトリストにも自動で登録されます。",
+    "whitelistLabel": "招待した人だけが入れるようにする（ホワイトリスト）",
+    "whitelistHint": "おすすめです。知らない人がサーバーに入ってくるのを防げます。",
+    "memoryLabel": "割り当てるメモリ",
+    "memoryHint": "おすすめは {{recommended}} です（この PC のメモリ：{{total}}）。増やしすぎると PC が重くなります。",
+    "summaryType": "種類",
+    "summaryVersion": "バージョン",
+    "summaryName": "名前",
+    "summaryMemory": "メモリ",
+    "eulaBody": "Minecraft のサーバーを動かすには、Mojang の利用規約（EULA）への同意が必要です。",
+    "eulaLink": "EULA を読む",
+    "eulaAgree": "Minecraft EULA に同意します",
+    "createButton": "作成する",
+    "progress": {
+      "java": "Java を準備しています",
+      "server": "サーバーをダウンロードしています",
+      "configure": "初期設定をしています",
+      "loader": "{{loader}} を組み込んでいます",
+      "modpack": "Mod パックのファイルを入れています"
+    },
+    "doneTitle": "「{{name}}」の準備ができました",
+    "doneBody": "起動すると、初回だけワールドの作成に少し時間がかかります。",
+    "doneOpen": "あとで起動する",
+    "doneStart": "起動する",
+    "failedTitle": "サーバーを作れませんでした",
+    "errors": {
+      "nameRequired": "名前を入れてください。",
+      "ownerInvalid": "Minecraft ID は、半角英数字と _ の 3〜16 文字です。",
+      "ownerRequired": "ホワイトリストを使うときは、あなたの ID を入れてください（入れないと、あなたも入れません）。",
+      "eulaRequired": "サーバーを作るには EULA への同意が必要です。"
+    },
+    "summaryLoader": "Mod ローダー",
+    "beta": "ベータ版",
+    "loaderVersion": "{{loader}} {{version}} を入れます",
+    "loaderHint": "このバージョンの Minecraft 用の、おすすめの {{loader}} を自動で選びました。",
+    "loaderBetaHint": "このバージョン用の {{loader}} は、まだベータ版です。うまく動かないときは、少し古いバージョンを選んでください。",
+    "loaderWait": "必要なファイルをダウンロードしています。数分かかることがあります。",
+    "modpackTitle": "Mod パックから作る",
+    "modpackBody": "Modrinth の Mod パック（.mrpack）を選ぶと、種類・バージョン・Mod をまとめて設定します。",
+    "modpackButton": "ファイルを選ぶ",
+    "modpackFiles": "{{done}} / {{total}} ファイル",
+    "summaryModpack": "Mod パック",
+    "modpackSummary": "{{name}}（{{count}} ファイル）"
+  },
+  "state": {
+    "stopped": "停止中",
+    "starting": "起動しています…",
+    "running": "稼働中",
+    "stopping": "停止しています…",
+    "crashed": "異常終了しました"
+  },
+  "server": {
+    "start": "起動",
+    "stop": "停止",
+    "delete": "サーバーを削除",
+    "deleteConfirm": "サーバーをごみ箱に移しますか？",
+    "deleteAction": "ごみ箱へ移す",
+    "openFolder": "フォルダを開く",
+    "tabOverview": "概要",
+    "tabConsole": "コンソール",
+    "firstStartTitle": "初めて起動するとき",
+    "firstStartBody": "Windows の「セキュリティの重要な警告」が出ることがあります。同じ Wi-Fi の友達と遊ぶときは「アクセスを許可する」を押してください。",
+    "status": "状態",
+    "uptime": "稼働時間 {{time}}",
+    "startingHint": "初回はワールドの作成に 1〜2 分かかることがあります。",
+    "crashedHint": "終了コード {{code}}。",
+    "showConsole": "コンソールで原因を見る",
+    "invite": "友達を招待",
+    "noLan": "ネットワークに接続されていません。",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "players": "プレイヤー",
+    "noPlayers": "いま参加している人はいません。",
+    "memory": "メモリ",
+    "runtimeInfo": "Java {{java}} で動きます",
+    "tabPlayers": "プレイヤー",
+    "tabSettings": "設定",
+    "stoppedHint": "「起動」を押すと、サーバーが動き出します。",
+    "runtimeLoader": "{{loader}} {{version}} ・ Java {{java}} で動きます",
+    "mods": "Mod",
+    "modCount": "{{count}} 個の Mod",
+    "modsHint": "「Mod」タブで、Mod を探して追加できます。遊ぶ人の PC にも同じ Mod が必要です。",
+    "openMods": "mods フォルダを開く",
+    "restarted": "異常終了したため、自動で再起動しました（{{count}} 回）。",
+    "manageMods": "Mod を管理",
+    "fromModpack": "Mod パック「{{name}}」から作ったサーバーです。",
+    "restartPending": "異常終了したので、{{seconds}} 秒後に自動で再起動します（{{count}} 回目）。続けて落ちるときは自動で止めて、原因を表示します。",
+    "restartCancel": "再起動しない",
+    "tabMods": "Mod",
+    "tabBackups": "バックアップ",
+    "autoDisabled": "サーバーでは使えない Mod を自動で無効にしました: {{names}}",
+    "autoDisabledHint": "Mod タブでスイッチを入れると、次からは無効にしません。",
+    "autoDisabledOpen": "Mod タブを開く"
+  },
+  "console": {
+    "empty": "サーバーを起動すると、ここにログが表示されます。",
+    "quickDay": "昼にする",
+    "quickClear": "晴れにする",
+    "quickSave": "ワールドを保存",
+    "placeholder": "コマンドを入力（例：say こんにちは）",
+    "send": "送信"
+  },
+  "errors": {
+    "network": "インターネットに接続できませんでした。接続を確認して、もう一度試してください。",
+    "checksum": "ダウンロードしたファイルが壊れていました。もう一度試してください。",
+    "playerNotFound": "Minecraft ID「{{detail}}」が見つかりませんでした。綴りを確認してください。",
+    "invalidInput": "入力内容に誤りがあります。",
+    "eulaNotAccepted": "EULA への同意が必要です。",
+    "portInUse": "ポート {{detail}} はほかのアプリが使っています。そのアプリを閉じるか、ほかのサーバーを止めてください。",
+    "alreadyRunning": "ほかのサーバー（{{detail}}）が動いています。先にそちらを停止してください。",
+    "notRunning": "サーバーが動いていません。先に起動してください。",
+    "notFound": "サーバーが見つかりませんでした。",
+    "javaFailed": "Java を準備できませんでした。もう一度試してください。",
+    "busy": "ほかのサーバーを作成中です。終わるまで待ってください。",
+    "unknown": "予期しないエラーが起きました。（{{detail}}）",
+    "installFailed": "Mod ローダーを組み込めませんでした。時間をおいて、もう一度試してください。（{{detail}}）",
+    "mustStop": "設定を変えるには、先にサーバーを停止してください。",
+    "notReady": "サーバーの起動中・停止中は変更できません。少し待ってから試してください。",
+    "invalidPack": "このファイルは読み込めませんでした。Mod パックやサーバーパックの形が正しいか確かめてください。（{{detail}}）",
+    "noCompatibleVersion": "「{{detail}}」には、このサーバーのバージョンで使えるものがありませんでした。",
+    "clientOnlyMod": "「{{detail}}」はクライアント専用の Mod なので、サーバーには入れられません。遊ぶ人の PC に入れてください。"
+  },
+  "settings": {
+    "title": "アプリ設定",
+    "appearance": "見た目",
+    "theme": "テーマ",
+    "themeSystem": "システムに合わせる",
+    "themeLight": "ライト",
+    "themeDark": "ダーク",
+    "language": "言語",
+    "languageHint": "「自動」は Windows の表示言語に合わせます。",
+    "languageSystem": "自動",
+    "about": "このアプリについて",
+    "version": "バージョン",
+    "license": "ライセンス",
+    "disclaimer": "Minecraft 公式の製品ではありません。Mojang および Microsoft が承認・関与しているものではありません。"
+  },
+  "serverSettings": {
+    "loading": "設定を読み込んでいます…",
+    "lockedTitle": "サーバーが動いている間は変更できません",
+    "lockedBody": "設定を変えるときは、サーバーを停止してください。",
+    "firstStartHint": "一度起動すると、ほかの設定もここに表示されるようになります。",
+    "groups": {
+      "server": "サーバー",
+      "game": "ゲーム",
+      "world": "ワールド",
+      "network": "接続",
+      "advanced": "詳細設定"
+    },
+    "nameLabel": "サーバーの名前",
+    "nameHint": "SabaKan の中で表示される名前です。",
+    "memoryLabel": "割り当てるメモリ",
+    "memoryHint": "Mod をたくさん入れるときは増やしてください（この PC のメモリ：{{total}}）。",
+    "fields": {
+      "motd": {
+        "label": "説明文",
+        "hint": "マイクラのサーバー一覧に表示される一言です。"
+      },
+      "difficulty": {
+        "label": "難易度",
+        "hint": "モンスターの強さや、おなかの減り方が変わります。"
+      },
+      "gamemode": {
+        "label": "ゲームモード",
+        "hint": "初めて参加した人のゲームモードです。"
+      },
+      "max-players": {
+        "label": "最大人数",
+        "hint": "同時に入れる人数です。"
+      },
+      "hardcore": {
+        "label": "ハードコア",
+        "hint": "死んでしまうと、観戦しかできなくなります。"
+      },
+      "pvp": {
+        "label": "PvP",
+        "hint": "プレイヤーどうしで攻撃できるようにします。"
+      },
+      "allow-flight": {
+        "label": "飛ぶのを許可する",
+        "hint": "空を飛べる Mod を使うときはオンにしてください（オフだとキックされることがあります）。"
+      },
+      "enable-command-block": {
+        "label": "コマンドブロック",
+        "hint": "コマンドブロックを使えるようにします。"
+      },
+      "level-seed": {
+        "label": "シード値",
+        "hint": "ワールドの地形の元になる値です。空欄ならランダムになります。"
+      },
+      "spawn-protection": {
+        "label": "スポーン地点の保護",
+        "hint": "スポーン地点のまわり何ブロックを、管理者以外が壊せないようにするか。0 で保護なし。"
+      },
+      "view-distance": {
+        "label": "描画距離",
+        "hint": "プレイヤーに送る範囲（チャンク数）です。大きいほど重くなります。"
+      },
+      "simulation-distance": {
+        "label": "シミュレーション距離",
+        "hint": "作物が育ったり動物が動いたりする範囲です。大きいほど重くなります。"
+      },
+      "server-port": {
+        "label": "ポート番号",
+        "hint": "ふつうは 25565 のまま使います。変えると、アドレスの後ろに「:ポート番号」が付きます。"
+      },
+      "online-mode": {
+        "label": "正規版チェック",
+        "hint": "Minecraft を購入した人だけが入れるようにします。"
+      }
+    },
+    "choices": {
+      "peaceful": "ピースフル",
+      "easy": "イージー",
+      "normal": "ノーマル",
+      "hard": "ハード",
+      "survival": "サバイバル",
+      "creative": "クリエイティブ",
+      "adventure": "アドベンチャー",
+      "spectator": "スペクテイター"
+    },
+    "seedLocked": "ワールドはもう作られているので、変えても今のワールドには反映されません。",
+    "onlineModeWarning": "オフにすると、他人の名前でなりすまして入れるようになります。おすすめしません。",
+    "showAll": "すべての項目を表示（{{count}} 項目）",
+    "hideAll": "閉じる",
+    "advancedHint": "server.properties のほかの項目です。意味がわかる項目だけ変えてください。",
+    "rangeError": "{{min}}〜{{max}} の数字を入れてください。",
+    "nameRequired": "名前を入れてください。",
+    "unsaved": "保存していない変更があります",
+    "saved": "保存しました。次に起動したときから反映されます。",
+    "save": "保存",
+    "reset": "元に戻す"
+  },
+  "players": {
+    "loading": "読み込んでいます…",
+    "busy": "サーバーの起動中・停止中は変更できません。少し待ってください。",
+    "runningNote": "サーバーが動いているので、変更はすぐに反映されます。",
+    "offlineNote": "正規版チェックがオフなので、ID が本当にあるかは確認しません。",
+    "whitelistTitle": "ホワイトリスト",
+    "whitelistOn": "オン：登録した人だけがサーバーに入れます。",
+    "whitelistOff": "オフ：だれでもサーバーに入れる状態です。",
+    "whitelistEmpty": "まだだれも登録されていません。",
+    "opsTitle": "管理者（OP）",
+    "opsHint": "コマンドを使ったり、サーバーを管理したりできる人です。",
+    "opsEmpty": "管理者はいません。",
+    "bansTitle": "BAN",
+    "bansHint": "BAN した人は、サーバーに入れなくなります。",
+    "bansEmpty": "BAN している人はいません。",
+    "ipBansTitle": "IP アドレスの BAN",
+    "ipBansEmpty": "BAN している IP アドレスはありません。",
+    "namePlaceholder": "Minecraft ID",
+    "ipPlaceholder": "IP アドレス",
+    "reasonPlaceholder": "理由（書かなくても OK）",
+    "add": "追加",
+    "ban": "BAN する",
+    "remove": "{{name}} を外す",
+    "invalidName": "Minecraft ID は、半角英数字と _ の 3〜16 文字です。",
+    "invalidIp": "IP アドレスの形が正しくありません（例：203.0.113.5）。",
+    "noReason": "理由なし"
+  },
+  "diagnosis": {
+    "title": "サーバーが異常終了しました",
+    "exitCode": "終了コード {{code}}",
+    "causeLabel": "考えられる原因と直し方",
+    "showConsole": "コンソールを見る",
+    "openCrashReport": "クラッシュレポートを開く",
+    "openMods": "Mod タブを開く",
+    "openFolder": "フォルダを開く",
+    "toSettings": "設定を開く",
+    "portInUse": {
+      "title": "ポートがほかのアプリに使われています",
+      "fix": "ほかのマイクラサーバーなど、同じポートを使うアプリを閉じてください。設定タブでポート番号を変えることもできます。"
+    },
+    "memoryTooLarge": {
+      "title": "PC のメモリが足りません",
+      "fix": "ほかのアプリを閉じるか、設定タブで割り当てるメモリを減らしてください。"
+    },
+    "outOfMemory": {
+      "title": "サーバーのメモリが足りなくなりました",
+      "fix": "設定タブで割り当てるメモリを増やしてください。Mod が多いほど、たくさんのメモリが必要です。"
+    },
+    "eula": {
+      "title": "EULA への同意が外れています",
+      "fix": "サーバーのフォルダにある eula.txt を開いて、「eula=false」を「eula=true」に書き換えてください。"
+    },
+    "javaVersion": {
+      "title": "Java のバージョンが合いません",
+      "fix": "新しい Java が必要な Mod が入っているかもしれません。この Minecraft のバージョン用の Mod か確認してください。",
+      "detail": "必要な Java：{{detail}}"
+    },
+    "modClientOnly": {
+      "title": "サーバーでは使えない Mod が入っています",
+      "fix": "ミニマップや見た目を変える Mod など、遊ぶ人の PC だけに入れる Mod（クライアント専用）を mods フォルダから外してください。"
+    },
+    "modDuplicate": {
+      "title": "同じ Mod が2つ入っています",
+      "fix": "mods フォルダに、同じ Mod の古いバージョンが残っていないか確認してください。"
+    },
+    "modMissingDependency": {
+      "title": "必要な Mod が足りないか、バージョンが合っていません",
+      "fix": "ログに書かれている前提 Mod を mods フォルダに入れるか、この Minecraft のバージョンに合う Mod に入れ替えてください。",
+      "detail": "足りない Mod：{{detail}}"
+    },
+    "modConflict": {
+      "title": "Mod どうしがぶつかっています",
+      "fix": "最近入れた Mod を外して、起動できるか試してください。",
+      "detail": "関係している Mod：{{detail}}"
+    },
+    "worldLocked": {
+      "title": "ワールドがほかのアプリに使われています",
+      "fix": "同じワールドを開いているサーバーやアプリがないか確認してください。PC を再起動すると直ることがあります。"
+    },
+    "worldLoad": {
+      "title": "ワールドを読み込めませんでした",
+      "fix": "Mod やデータパックを外したあとに起きることがあります。外したものを戻してから起動してください。"
+    },
+    "unknown": {
+      "title": "原因を特定できませんでした",
+      "fix": "コンソールの赤い行や、クラッシュレポートに手がかりがあります。"
+    },
+    "startAgain": "もう一度起動",
+    "fix": {
+      "port": "空いているポートに変える",
+      "memory": "メモリを {{size}} に下げる",
+      "java": "Java {{version}} に切り替える",
+      "dependency": "{{mod}} を入れる",
+      "clientOnly": "クライアント専用の Mod を無効にする"
+    },
+    "fixed": {
+      "port": "ポートを {{port}} に変えました。友達に伝えるアドレスも変わります。",
+      "memory": "メモリを {{size}} にしました。",
+      "java": "Java {{version}} を使うようにしました（次の起動で自動で入れます）。",
+      "dependency": "入れました: {{names}}",
+      "clientOnly": "無効にしました: {{names}}",
+      "noClientOnly": "クライアント専用とわかる Mod は見つかりませんでした。Mod タブで、最近入れた Mod を無効にして試してください。"
+    }
+  },
+  "share": {
+    "lanTitle": "同じ Wi-Fi・LAN の友達",
+    "lanHint": "この PC からは {{local}} で入れます。",
+    "outsideTitle": "家の外の友達",
+    "offHint": "家の外からは入れません。家の外の友達と遊ぶときは、UPnP か playit.gg を選んでください。",
+    "methods": {
+      "off": "使わない",
+      "upnp": "UPnP",
+      "playit": "playit.gg"
+    },
+    "upnp": {
+      "idle": "サーバーを起動すると、ルーターのポートを自動で開けます。止めると閉じます。",
+      "working": "ルーターにポートを開けてもらっています…",
+      "privacy": "UPnP では、自宅のグローバル IP アドレスを友達に教えることになります。知っている人にだけ伝えてください。",
+      "tryPlayit": "playit.gg を使うと、どんな回線でもつながり、自宅の IP アドレスも知られません。",
+      "usePlayit": "playit.gg に切り替える",
+      "errors": {
+        "noRouter": "UPnP に対応したルーターが見つかりませんでした。",
+        "mappingFailed": "ルーターがポートを開けてくれませんでした。",
+        "notGlobal": "この回線（v6プラス・CGNAT・ルーターが2台など）では、ポートを開けても外から届きません。"
+      }
+    },
+    "playit": {
+      "step1": "playit.gg の公式サイトから、Windows 用のアプリを入れて起動します。",
+      "step2": "表示された案内に従って、ブラウザで playit.gg の無料アカウントを作り、この PC を登録します。",
+      "step3": "playit.gg のサイトでトンネルを作ります。種類は「Minecraft Java」、ローカルのポートは {{port}} にします。",
+      "step4": "できたアドレス（例: example.joinmc.link）をここに貼ってください。",
+      "openDownload": "公式サイトを開く",
+      "openTunnels": "トンネルのページを開く",
+      "save": "登録",
+      "invalid": "アドレスの形が正しくありません。例: example.joinmc.link",
+      "notRunning": "playit.gg のアプリが動いていません。アプリを起動しないと、友達は入れません。",
+      "recheck": "確認し直す",
+      "change": "アドレスを変える",
+      "note": "playit.gg は SabaKan とは別の無料サービスです。アプリは公式サイトから入れてください。サーバーを使うときは、playit.gg のアプリも起動しておいてください。"
+    },
+    "reach": {
+      "check": "外から入れるか確かめる",
+      "needsRunning": "サーバーを起動すると確かめられます。",
+      "ok": "外から入れます。このアドレスを友達に送ってください。",
+      "unreachable": "外からは入れませんでした。Windows のファイアウォールで Java が許可されているか確かめてください。",
+      "error": "確かめられませんでした。少し待ってからもう一度試してください。",
+      "note": "確かめるときに、このアドレスを mcstatus.io（外部のサービス）に送ります。結果は1分ほど前のものになることがあります。"
+    },
+    "message": {
+      "header": "Minecraft のサーバー「{{name}}」に遊びに来てね！",
+      "address": "アドレス: {{address}}",
+      "version": "バージョン: {{version}}",
+      "mods": "Mod が必要です。送った Mod パック（.mrpack）を Modrinth App か Prism Launcher で開くと、同じ Mod で遊べます。",
+      "hint": "アドレスとバージョンなど、友達に送る文をまとめてコピーできます。",
+      "copy": "友達に送る文をコピー"
+    }
+  },
+  "mods": {
+    "close": "閉じる",
+    "issues": {
+      "clientOnly": "クライアント専用",
+      "wrongLoader": "ローダー違い",
+      "wrongVersion": "バージョン違いかも"
+    },
+    "updateBadge": "更新あり: {{version}}",
+    "disabled": "無効",
+    "removeConfirm": "ごみ箱へ移す",
+    "enableLabel": "{{name}} を使う",
+    "remove": "{{name}} を削除",
+    "installed": "入れました: {{names}}",
+    "alreadyInstalled": "{{name}} はもう入っています。",
+    "skippedClientOnly": "クライアント専用なので入れなかった前提 Mod: {{names}}",
+    "backToList": "一覧に戻る",
+    "searchPlaceholder": "Mod を探す（例: Fabric API、JEI）",
+    "searchHint": "{{loader}} {{version}} で使える Mod だけを表示しています。",
+    "noResults": "見つかりませんでした。別のことばで探してみてください。",
+    "byAuthor": "作者: {{author}}",
+    "downloads": "{{count}} ダウンロード",
+    "clientOnlyHint": "クライアント専用の Mod です。サーバーではなく、遊ぶ人の PC に入れてください。",
+    "added": "追加済み",
+    "add": "追加",
+    "searching": "探しています…",
+    "more": "もっと見る",
+    "poweredBy": "Mod の情報は Modrinth（modrinth.com）から取得しています。",
+    "addedFiles": "Mod を追加しました。",
+    "dropOnlyJar": "Mod の jar ファイルだけを追加できます。",
+    "locked": "サーバーを止めると、Mod を追加・削除できます（動いている間はファイルが使われています）。",
+    "find": "Mod を探す",
+    "addFile": "ファイルから追加",
+    "updated": "{{count}} 個の Mod を更新しました。",
+    "updateFailed": "更新できなかった Mod: {{names}}",
+    "updateAll": "すべて更新（{{count}}）",
+    "exported": "友達用の Mod パックを保存しました（{{count}} 個の Mod）。",
+    "exportManual": "Modrinth にないので、自分で渡す必要がある Mod: {{names}}",
+    "export": "友達用に書き出す",
+    "imported": "サーバーパックを取り込みました（{{count}} 個の Mod）。",
+    "importPack": "サーバーパックを取り込む",
+    "clientOnlyFound": "クライアント専用の Mod が {{count}} 個あります。サーバーを起動するときに自動で無効にします（今すぐ無効にすることもできます）。",
+    "disableClientOnly": "まとめて無効にする",
+    "disabledClientOnly": "クライアント専用の Mod を無効にしました。",
+    "offline": "インターネットにつながっていないため、Modrinth の情報（アイコン・更新）は表示していません。",
+    "emptyTitle": "まだ Mod が入っていません",
+    "emptyBody": "「Mod を探す」で Modrinth から探して入れるか、jar ファイルをここにドラッグ＆ドロップしてください。必要な前提 Mod も自動で入れます。",
+    "loading": "読み込んでいます…",
+    "removed": "{{name}} をごみ箱へ移しました。",
+    "friendHint": "遊ぶ人の PC にも同じ Mod が必要です。「友達用に書き出す」で作ったファイルを送ると、Modrinth App や Prism Launcher で同じ Mod をまとめて入れられます。CurseForge アプリなどを使う友達には「zip にまとめる」で作った zip を送ってください。",
+    "addedSome": "{{count}} 個の Mod を追加しました。",
+    "skippedClientOnlyAdd": "クライアント専用の Mod は、サーバーに入れても使えず、起動できなくなることもあるので入れませんでした。",
+    "addAnyway": "それでも入れる",
+    "kept": "自動で無効にしない",
+    "zip": "zip にまとめる",
+    "zipped": "{{count}} 個の Mod を zip にまとめました。ギガファイル便などにアップロードして、友達に URL を送ってください。",
+    "zipSkipped": "サーバー専用なので入れなかった Mod: {{names}}",
+    "zipLicense": "Mod によっては、作者が再配布を禁止しています。友達の間だけで使ってください。",
+    "openGigafile": "ギガファイル便を開く",
+    "showFile": "フォルダで表示"
+  },
+  "backups": {
+    "kinds": {
+      "manual": "手動",
+      "auto": "自動",
+      "stop": "停止したとき",
+      "restore": "戻す前の状態"
+    },
+    "restoreConfirm": "今のワールドを、このときの状態に戻しますか？",
+    "deleteConfirm": "このバックアップを削除しますか？",
+    "restore": "戻す",
+    "delete": "削除",
+    "stopToRestore": "サーバーを止めると戻せます",
+    "created": "バックアップを取りました。",
+    "working": "バックアップ中…",
+    "create": "今すぐバックアップ",
+    "openFolder": "フォルダを開く",
+    "runningNote": "動いている間も、保存を一時的に止めて安全に取ります。",
+    "autoTitle": "自動バックアップ",
+    "interval": "動いている間に取る間隔",
+    "intervalOff": "取らない",
+    "everyHours": "{{count}} 時間ごと",
+    "onStop": "サーバーを止めたときに取る",
+    "onStopHint": "いちばん新しい状態がいつも残ります。",
+    "keep": "残す数",
+    "keepHint": "自動で取ったものは、古いものから消します（手動のものは消しません）。",
+    "keepCount": "{{count}} 個",
+    "restartTitle": "もしものとき",
+    "autoRestart": "異常終了したら自動で再起動する",
+    "autoRestartHint": "10 分の間に何度も落ちるときは、自動で止めて原因を表示します。",
+    "listTitle": "バックアップ一覧",
+    "empty": "まだバックアップはありません。",
+    "restored": "バックアップから戻しました。",
+    "deleted": "バックアップを削除しました。",
+    "restoreHint": "戻すときは、念のため今の状態も自動でバックアップします。バックアップにはワールドと、設定・ホワイトリストなどのファイルが入っています。"
+  },
+  "update": {
+    "sidebar": "新しいバージョン {{version}}",
+    "title": "アップデート",
+    "unsupported": "この SabaKan は自動アップデートに対応していません（開発版など）。",
+    "checking": "新しいバージョンを確かめています…",
+    "available": "新しいバージョン {{version}} があります。",
+    "download": "ダウンロード",
+    "downloading": "ダウンロード中… {{percent}}%",
+    "stopServers": "サーバーをすべて止めてから更新してください。",
+    "ready": "{{version}} の準備ができました。再起動すると更新します。",
+    "install": "再起動して更新",
+    "none": "最新のバージョンです。",
+    "error": "確かめられませんでした。インターネットの接続を確かめてください。",
+    "idle": "新しいバージョンがあるか、GitHub で確かめます。",
+    "check": "確認する"
+  },
+  "startCheck": {
+    "title": "前提 Mod が足りません",
+    "body": "このままだと、サーバーが起動できないかもしれません。足りない Mod を入れてから起動しますか？",
+    "requiredBy": "{{names}} が必要としています",
+    "disabled": "無効になっているので、有効に戻します",
+    "install": "入れてから起動",
+    "installing": "入れています…",
+    "startAnyway": "そのまま起動",
+    "failed": "Modrinth で見つからなかった Mod: {{names}}。CurseForge などから手で入れてください。"
+  }
+}

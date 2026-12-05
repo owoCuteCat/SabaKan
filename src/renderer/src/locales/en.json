@@ -1,0 +1,563 @@
+{
+  "common": {
+    "back": "Back",
+    "next": "Next",
+    "cancel": "Cancel",
+    "retry": "Try again"
+  },
+  "nav": {
+    "servers": "Servers",
+    "noServers": "No servers yet",
+    "newServer": "New server",
+    "settings": "Settings"
+  },
+  "home": {
+    "title": "Create your first server",
+    "body": "Pick a type and a version. SabaKan sets up Java and installs everything for you.",
+    "cta": "Create server",
+    "step1Title": "Pick",
+    "step1Body": "Choose a type and version",
+    "step2Title": "Relax",
+    "step2Body": "Java and the server are set up for you",
+    "step3Title": "Play",
+    "step3Body": "Send the address to your friends"
+  },
+  "types": {
+    "vanilla": "Vanilla",
+    "fabric": "Fabric",
+    "forge": "Forge",
+    "neoforge": "NeoForge"
+  },
+  "create": {
+    "step": "Step {{current}} of {{total}}",
+    "typeTitle": "What kind of server?",
+    "versionTitle": "Choose a version",
+    "detailsTitle": "Server settings",
+    "eulaTitle": "One last check",
+    "creatingTitle": "Setting up your server",
+    "vanillaDesc": "No mods. Minecraft as you know it",
+    "fabricDesc": "For lighter mods. Quick to support new versions",
+    "forgeDesc": "For classic large mods",
+    "neoforgeDesc": "For large mods on newer versions",
+    "comingSoon": "Coming soon",
+    "helpTitle": "Which one should I pick?",
+    "helpBody": "A mod's download page says whether it's for Fabric, Forge, or NeoForge. If you won't use mods, pick Vanilla.",
+    "loadingVersions": "Loading versions…",
+    "versionLabel": "Minecraft version",
+    "versionHint": "Everyone who joins needs to play on this same Minecraft version.",
+    "latest": "Latest",
+    "defaultName": "My server",
+    "nameLabel": "Server name",
+    "ownerLabel": "Your Minecraft username",
+    "ownerHint": "You'll become an operator (OP) and be added to the whitelist.",
+    "whitelistLabel": "Only let invited players join (whitelist)",
+    "whitelistHint": "Recommended. Keeps strangers off your server.",
+    "memoryLabel": "Memory",
+    "memoryHint": "{{recommended}} is recommended (this PC has {{total}}). Too much can slow your PC down.",
+    "summaryType": "Type",
+    "summaryVersion": "Version",
+    "summaryName": "Name",
+    "summaryMemory": "Memory",
+    "eulaBody": "Running a Minecraft server requires agreeing to Mojang's End User License Agreement (EULA).",
+    "eulaLink": "Read the EULA",
+    "eulaAgree": "I agree to the Minecraft EULA",
+    "createButton": "Create",
+    "progress": {
+      "java": "Setting up Java",
+      "server": "Downloading the server",
+      "configure": "Configuring",
+      "loader": "Installing {{loader}}",
+      "modpack": "Installing modpack files"
+    },
+    "doneTitle": "\"{{name}}\" is ready",
+    "doneBody": "The first start takes a moment while the world is generated.",
+    "doneOpen": "Start later",
+    "doneStart": "Start server",
+    "failedTitle": "Couldn't create the server",
+    "errors": {
+      "nameRequired": "Enter a name.",
+      "ownerInvalid": "Minecraft usernames are 3–16 letters, numbers, or underscores.",
+      "ownerRequired": "Enter your username to use the whitelist. Without it, you can't join either.",
+      "eulaRequired": "Agree to the EULA to create a server."
+    },
+    "summaryLoader": "Mod loader",
+    "beta": "Beta",
+    "loaderVersion": "Installs {{loader}} {{version}}",
+    "loaderHint": "SabaKan picked the recommended {{loader}} for this Minecraft version.",
+    "loaderBetaHint": "{{loader}} for this version is still in beta. If it does not work well, choose a slightly older version.",
+    "loaderWait": "Downloading the files it needs. This can take a few minutes.",
+    "modpackTitle": "Create from a modpack",
+    "modpackBody": "Choose a Modrinth modpack (.mrpack) to set up the type, version and mods at once.",
+    "modpackButton": "Choose file",
+    "modpackFiles": "{{done}} / {{total}} files",
+    "summaryModpack": "Modpack",
+    "modpackSummary": "{{name}} ({{count}} files)"
+  },
+  "state": {
+    "stopped": "Stopped",
+    "starting": "Starting…",
+    "running": "Running",
+    "stopping": "Stopping…",
+    "crashed": "Crashed"
+  },
+  "server": {
+    "start": "Start",
+    "stop": "Stop",
+    "delete": "Delete server",
+    "deleteConfirm": "Move this server to the Recycle Bin?",
+    "deleteAction": "Move to Recycle Bin",
+    "openFolder": "Open folder",
+    "tabOverview": "Overview",
+    "tabConsole": "Console",
+    "firstStartTitle": "Before the first start",
+    "firstStartBody": "Windows may show a security alert. To play with friends on the same Wi-Fi, choose \"Allow access\".",
+    "status": "Status",
+    "uptime": "Up for {{time}}",
+    "startingHint": "The first start can take a minute or two while the world is generated.",
+    "crashedHint": "Exit code {{code}}.",
+    "showConsole": "See what happened in the console",
+    "invite": "Invite friends",
+    "noLan": "You're not connected to a network.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "players": "Players",
+    "noPlayers": "Nobody's online right now.",
+    "memory": "Memory",
+    "runtimeInfo": "Runs on Java {{java}}",
+    "tabPlayers": "Players",
+    "tabSettings": "Settings",
+    "stoppedHint": "Press Start to run the server.",
+    "runtimeLoader": "Runs {{loader}} {{version}} on Java {{java}}",
+    "mods": "Mods",
+    "modCount": "Mods: {{count}}",
+    "modsHint": "Find and add mods in the Mods tab. Players need the same mods on their PC.",
+    "openMods": "Open mods folder",
+    "restarted": "Restarted automatically after a crash ({{count}}).",
+    "manageMods": "Manage mods",
+    "fromModpack": "Created from the modpack \"{{name}}\".",
+    "restartPending": "The server crashed. Restarting automatically in {{seconds}} s (attempt {{count}}). If it keeps crashing, SabaKan stops and shows the cause.",
+    "restartCancel": "Don't restart",
+    "tabMods": "Mods",
+    "tabBackups": "Backups",
+    "autoDisabled": "Mods that do not work on a server were disabled automatically: {{names}}",
+    "autoDisabledHint": "Turn one back on in the Mods tab and it will not be disabled again.",
+    "autoDisabledOpen": "Open the Mods tab"
+  },
+  "console": {
+    "empty": "Start the server to see its log here.",
+    "quickDay": "Make it day",
+    "quickClear": "Clear weather",
+    "quickSave": "Save world",
+    "placeholder": "Type a command (for example: say hello)",
+    "send": "Send"
+  },
+  "errors": {
+    "network": "Couldn't connect to the internet. Check your connection and try again.",
+    "checksum": "A downloaded file was damaged. Try again.",
+    "playerNotFound": "Couldn't find the Minecraft username \"{{detail}}\". Check the spelling.",
+    "invalidInput": "Some of the details aren't valid.",
+    "eulaNotAccepted": "You need to agree to the EULA.",
+    "portInUse": "Port {{detail}} is used by another app. Close that app or stop the other server.",
+    "alreadyRunning": "Another server ({{detail}}) is running. Stop it first.",
+    "notRunning": "The server isn't running. Start it first.",
+    "notFound": "Couldn't find that server.",
+    "javaFailed": "Couldn't set up Java. Try again.",
+    "busy": "Another server is being created. Wait for it to finish.",
+    "unknown": "Something unexpected went wrong. ({{detail}})",
+    "installFailed": "Couldn’t install the mod loader. Please try again later. ({{detail}})",
+    "mustStop": "Stop the server before changing its settings.",
+    "notReady": "Changes are not possible while the server is starting or stopping. Try again in a moment.",
+    "invalidPack": "This file couldn't be read. Check that it is a valid modpack or server pack. ({{detail}})",
+    "noCompatibleVersion": "No version of \"{{detail}}\" works with this server's version.",
+    "clientOnlyMod": "\"{{detail}}\" is a client-only mod, so it can't be installed on the server. Install it on the players' PCs."
+  },
+  "settings": {
+    "title": "Settings",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "themeSystem": "Match system",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "language": "Language",
+    "languageHint": "Auto follows your Windows display language.",
+    "languageSystem": "Auto",
+    "about": "About",
+    "version": "Version",
+    "license": "License",
+    "disclaimer": "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
+  },
+  "serverSettings": {
+    "loading": "Loading settings…",
+    "lockedTitle": "Settings can’t be changed while the server is running",
+    "lockedBody": "Stop the server to change its settings.",
+    "firstStartHint": "More settings will show up here after the first start.",
+    "groups": {
+      "server": "Server",
+      "game": "Game",
+      "world": "World",
+      "network": "Connection",
+      "advanced": "Advanced"
+    },
+    "nameLabel": "Server name",
+    "nameHint": "The name shown in SabaKan.",
+    "memoryLabel": "Memory",
+    "memoryHint": "Give it more when you use many mods (this PC has {{total}}).",
+    "fields": {
+      "motd": {
+        "label": "Description",
+        "hint": "The message shown in the Minecraft server list."
+      },
+      "difficulty": {
+        "label": "Difficulty",
+        "hint": "Changes how strong mobs are and how fast hunger drops."
+      },
+      "gamemode": {
+        "label": "Game mode",
+        "hint": "The game mode for players joining for the first time."
+      },
+      "max-players": {
+        "label": "Max players",
+        "hint": "How many people can be online at once."
+      },
+      "hardcore": {
+        "label": "Hardcore",
+        "hint": "Players who die can only spectate."
+      },
+      "pvp": {
+        "label": "PvP",
+        "hint": "Let players attack each other."
+      },
+      "allow-flight": {
+        "label": "Allow flying",
+        "hint": "Turn on when using mods that let you fly (otherwise players may be kicked)."
+      },
+      "enable-command-block": {
+        "label": "Command blocks",
+        "hint": "Allow command blocks to run."
+      },
+      "level-seed": {
+        "label": "Seed",
+        "hint": "The value used to generate the world. Leave empty for a random one."
+      },
+      "spawn-protection": {
+        "label": "Spawn protection",
+        "hint": "Radius around spawn that only operators can change. 0 turns it off."
+      },
+      "view-distance": {
+        "label": "View distance",
+        "hint": "How many chunks are sent to players. Higher is heavier."
+      },
+      "simulation-distance": {
+        "label": "Simulation distance",
+        "hint": "How far crops grow and mobs move. Higher is heavier."
+      },
+      "server-port": {
+        "label": "Port",
+        "hint": "Usually leave it at 25565. Other ports are added to the address as “:port”."
+      },
+      "online-mode": {
+        "label": "Account check",
+        "hint": "Only people who bought Minecraft can join."
+      }
+    },
+    "choices": {
+      "peaceful": "Peaceful",
+      "easy": "Easy",
+      "normal": "Normal",
+      "hard": "Hard",
+      "survival": "Survival",
+      "creative": "Creative",
+      "adventure": "Adventure",
+      "spectator": "Spectator"
+    },
+    "seedLocked": "The world already exists, so this won’t change it.",
+    "onlineModeWarning": "When off, anyone can join using someone else’s name. Not recommended.",
+    "showAll": "Show all ({{count}})",
+    "hideAll": "Hide",
+    "advancedHint": "Other entries in server.properties. Only change the ones you understand.",
+    "rangeError": "Enter a number from {{min}} to {{max}}.",
+    "nameRequired": "Enter a name.",
+    "unsaved": "You have unsaved changes",
+    "saved": "Saved. Changes apply the next time the server starts.",
+    "save": "Save",
+    "reset": "Undo"
+  },
+  "players": {
+    "loading": "Loading…",
+    "busy": "Changes are not possible while the server is starting or stopping. Please wait a moment.",
+    "runningNote": "The server is running, so changes apply right away.",
+    "offlineNote": "Account check is off, so names are not checked with Mojang.",
+    "whitelistTitle": "Whitelist",
+    "whitelistOn": "On: only listed players can join.",
+    "whitelistOff": "Off: anyone can join.",
+    "whitelistEmpty": "No one is listed yet.",
+    "opsTitle": "Operators (OP)",
+    "opsHint": "People who can use commands and manage the server.",
+    "opsEmpty": "There are no operators.",
+    "bansTitle": "Bans",
+    "bansHint": "Banned players can’t join the server.",
+    "bansEmpty": "No one is banned.",
+    "ipBansTitle": "Banned IP addresses",
+    "ipBansEmpty": "No IP addresses are banned.",
+    "namePlaceholder": "Minecraft ID",
+    "ipPlaceholder": "IP address",
+    "reasonPlaceholder": "Reason (optional)",
+    "add": "Add",
+    "ban": "Ban",
+    "remove": "Remove {{name}}",
+    "invalidName": "A Minecraft ID is 3–16 letters, numbers, or _.",
+    "invalidIp": "That doesn’t look like an IP address (e.g. 203.0.113.5).",
+    "noReason": "No reason"
+  },
+  "diagnosis": {
+    "title": "The server stopped unexpectedly",
+    "exitCode": "Exit code {{code}}",
+    "causeLabel": "Possible causes and fixes",
+    "showConsole": "Open console",
+    "openCrashReport": "Open crash report",
+    "openMods": "Open the Mods tab",
+    "openFolder": "Open folder",
+    "toSettings": "Open settings",
+    "portInUse": {
+      "title": "The port is used by another app",
+      "fix": "Close other Minecraft servers or apps that use the same port. You can also change the port in Settings."
+    },
+    "memoryTooLarge": {
+      "title": "The PC doesn’t have enough memory",
+      "fix": "Close other apps, or lower the memory in Settings."
+    },
+    "outOfMemory": {
+      "title": "The server ran out of memory",
+      "fix": "Give it more memory in Settings. More mods need more memory."
+    },
+    "eula": {
+      "title": "The EULA agreement was removed",
+      "fix": "Open eula.txt in the server folder and change “eula=false” to “eula=true”."
+    },
+    "javaVersion": {
+      "title": "The Java version doesn’t match",
+      "fix": "A mod may need a newer Java. Check that your mods are for this Minecraft version.",
+      "detail": "Required Java: {{detail}}"
+    },
+    "modClientOnly": {
+      "title": "A mod can’t run on servers",
+      "fix": "Remove client-only mods (minimaps, visual mods, and so on) from the mods folder. Those go on players’ PCs only."
+    },
+    "modDuplicate": {
+      "title": "The same mod is installed twice",
+      "fix": "Check the mods folder for older copies of the same mod."
+    },
+    "modMissingDependency": {
+      "title": "A required mod is missing or the wrong version",
+      "fix": "Add the required mod shown in the log, or replace mods with ones made for this Minecraft version.",
+      "detail": "Missing mod: {{detail}}"
+    },
+    "modConflict": {
+      "title": "Mods are conflicting",
+      "fix": "Remove the mods you added most recently and try again.",
+      "detail": "Related mod: {{detail}}"
+    },
+    "worldLocked": {
+      "title": "The world is in use by another app",
+      "fix": "Make sure nothing else has this world open. Restarting the PC can help."
+    },
+    "worldLoad": {
+      "title": "The world couldn’t be loaded",
+      "fix": "This can happen after removing mods or data packs. Put them back and start again."
+    },
+    "unknown": {
+      "title": "The cause couldn’t be determined",
+      "fix": "Look at red lines in the console or open the crash report for clues."
+    },
+    "startAgain": "Start again",
+    "fix": {
+      "port": "Use a free port",
+      "memory": "Lower memory to {{size}}",
+      "java": "Switch to Java {{version}}",
+      "dependency": "Install {{mod}}",
+      "clientOnly": "Disable client-only mods"
+    },
+    "fixed": {
+      "port": "Port changed to {{port}}. The address for friends changes too.",
+      "memory": "Memory set to {{size}}.",
+      "java": "Java {{version}} will be used (installed automatically on next start).",
+      "dependency": "Installed: {{names}}",
+      "clientOnly": "Disabled: {{names}}",
+      "noClientOnly": "No known client-only mods were found. Try disabling recently added mods in the Mods tab."
+    }
+  },
+  "share": {
+    "lanTitle": "Friends on the same Wi-Fi / LAN",
+    "lanHint": "On this PC, use {{local}}.",
+    "outsideTitle": "Friends outside your home",
+    "offHint": "Friends outside your home can't join. Choose UPnP or playit.gg to play with them.",
+    "methods": {
+      "off": "Off",
+      "upnp": "UPnP",
+      "playit": "playit.gg"
+    },
+    "upnp": {
+      "idle": "When the server starts, SabaKan asks your router to open the port. It closes when the server stops.",
+      "working": "Asking your router to open the port…",
+      "privacy": "With UPnP, friends connect to your home IP address. Only share it with people you trust.",
+      "tryPlayit": "playit.gg works on any connection and keeps your home IP address private.",
+      "usePlayit": "Switch to playit.gg",
+      "errors": {
+        "noRouter": "No router with UPnP was found.",
+        "mappingFailed": "The router refused to open the port.",
+        "notGlobal": "On this connection (CGNAT, two routers, etc.), friends can't reach an opened port."
+      }
+    },
+    "playit": {
+      "step1": "Install the Windows app from the official playit.gg website and start it.",
+      "step2": "Follow its instructions to create a free playit.gg account in your browser and add this PC.",
+      "step3": "Create a tunnel on the playit.gg website. Type: \"Minecraft Java\", local port: {{port}}.",
+      "step4": "Paste the address it gives you (e.g. example.joinmc.link) here.",
+      "openDownload": "Open the website",
+      "openTunnels": "Open the tunnels page",
+      "save": "Save",
+      "invalid": "That address doesn't look right. Example: example.joinmc.link",
+      "notRunning": "The playit.gg app isn't running. Friends can't join until you start it.",
+      "recheck": "Check again",
+      "change": "Change address",
+      "note": "playit.gg is a free service separate from SabaKan. Install its app from the official website, and keep it running while you play."
+    },
+    "reach": {
+      "check": "Check from outside",
+      "needsRunning": "Start the server to check.",
+      "ok": "Reachable from outside. Send this address to your friends.",
+      "unreachable": "Not reachable from outside. Check that Java is allowed in Windows Firewall.",
+      "error": "Couldn't check. Wait a moment and try again.",
+      "note": "Checking sends this address to mcstatus.io (an external service). The result may be up to a minute old."
+    },
+    "message": {
+      "header": "Come play on my Minecraft server \"{{name}}\"!",
+      "address": "Address: {{address}}",
+      "version": "Version: {{version}}",
+      "mods": "Mods are required. Open the modpack (.mrpack) I sent in the Modrinth App or Prism Launcher to get the same mods.",
+      "hint": "Copy a message for friends with the address, version and more.",
+      "copy": "Copy message for friends"
+    }
+  },
+  "mods": {
+    "close": "Close",
+    "issues": {
+      "clientOnly": "Client only",
+      "wrongLoader": "Wrong loader",
+      "wrongVersion": "Maybe wrong version"
+    },
+    "updateBadge": "Update: {{version}}",
+    "disabled": "Disabled",
+    "removeConfirm": "Move to Recycle Bin",
+    "enableLabel": "Use {{name}}",
+    "remove": "Remove {{name}}",
+    "installed": "Installed: {{names}}",
+    "alreadyInstalled": "{{name}} is already installed.",
+    "skippedClientOnly": "Client-only dependencies not installed: {{names}}",
+    "backToList": "Back to list",
+    "searchPlaceholder": "Search mods (e.g. Fabric API, JEI)",
+    "searchHint": "Showing mods for {{loader}} {{version}} only.",
+    "noResults": "Nothing found. Try other words.",
+    "byAuthor": "by {{author}}",
+    "downloads": "{{count}} downloads",
+    "clientOnlyHint": "Client-only mod. Install it on the players’ PCs, not on the server.",
+    "added": "Added",
+    "add": "Add",
+    "searching": "Searching…",
+    "more": "Show more",
+    "poweredBy": "Mod information comes from Modrinth (modrinth.com).",
+    "addedFiles": "Mods added.",
+    "dropOnlyJar": "Only mod .jar files can be added.",
+    "locked": "Stop the server to add or remove mods (their files are in use while it runs).",
+    "find": "Find mods",
+    "addFile": "Add from file",
+    "updated": "Mods updated: {{count}}",
+    "updateFailed": "Could not update: {{names}}",
+    "updateAll": "Update all ({{count}})",
+    "exported": "Saved the modpack for friends (mods: {{count}}).",
+    "exportManual": "Not on Modrinth, so send these yourself: {{names}}",
+    "export": "Export for friends",
+    "imported": "Server pack imported (mods: {{count}}).",
+    "importPack": "Import server pack",
+    "clientOnlyFound": "Client-only mods found: {{count}}. They are disabled automatically when the server starts (you can also disable them now).",
+    "disableClientOnly": "Disable them",
+    "disabledClientOnly": "Client-only mods disabled.",
+    "offline": "Offline, so Modrinth information (icons, updates) is not shown.",
+    "emptyTitle": "No mods yet",
+    "emptyBody": "Use \"Find mods\" to install from Modrinth, or drag and drop .jar files here. Required dependencies are installed automatically.",
+    "loading": "Loading…",
+    "removed": "Moved {{name}} to the Recycle Bin.",
+    "friendHint": "Players need the same mods. Send them the file from \"Export for friends\" and they can install everything at once in the Modrinth App or Prism Launcher. For friends on the CurseForge app, send the zip from \"Zip the mods\".",
+    "addedSome": "Added mods: {{count}}.",
+    "skippedClientOnlyAdd": "Client-only mods were not added. They do nothing on a server and can stop it from starting.",
+    "addAnyway": "Add anyway",
+    "kept": "Not disabled automatically",
+    "zip": "Zip the mods",
+    "zipped": "Zipped mods: {{count}}. Upload the file to a file-sharing service and send the link to your friends.",
+    "zipSkipped": "Server-only mods left out: {{names}}",
+    "zipLicense": "Some mod authors do not allow redistribution. Share this only with your friends.",
+    "openGigafile": "Open GigaFile便",
+    "showFile": "Show in folder"
+  },
+  "backups": {
+    "kinds": {
+      "manual": "Manual",
+      "auto": "Scheduled",
+      "stop": "On stop",
+      "restore": "Before restore"
+    },
+    "restoreConfirm": "Restore the world to this point?",
+    "deleteConfirm": "Delete this backup?",
+    "restore": "Restore",
+    "delete": "Delete",
+    "stopToRestore": "Stop the server to restore",
+    "created": "Backup created.",
+    "working": "Backing up…",
+    "create": "Back up now",
+    "openFolder": "Open folder",
+    "runningNote": "While running, saving is paused briefly so the backup is safe.",
+    "autoTitle": "Automatic backups",
+    "interval": "Interval while running",
+    "intervalOff": "Off",
+    "everyHours": "Every {{count}} h",
+    "onStop": "Back up when the server stops",
+    "onStopHint": "Your latest world is always kept.",
+    "keep": "Backups to keep",
+    "keepHint": "Older automatic backups are deleted. Manual ones are kept.",
+    "keepCount": "Keep {{count}}",
+    "restartTitle": "If something goes wrong",
+    "autoRestart": "Restart automatically after a crash",
+    "autoRestartHint": "If it crashes repeatedly within 10 minutes, SabaKan stops and shows the cause.",
+    "listTitle": "Backups",
+    "empty": "No backups yet.",
+    "restored": "Restored from the backup.",
+    "deleted": "Backup deleted.",
+    "restoreHint": "Before restoring, the current state is backed up too. Backups include the world and files like settings and the whitelist."
+  },
+  "update": {
+    "sidebar": "New version {{version}}",
+    "title": "Updates",
+    "unsupported": "This copy of SabaKan doesn't support automatic updates (development build, etc.).",
+    "checking": "Checking for a new version…",
+    "available": "Version {{version}} is available.",
+    "download": "Download",
+    "downloading": "Downloading… {{percent}}%",
+    "stopServers": "Stop all servers before updating.",
+    "ready": "{{version}} is ready. Restart to update.",
+    "install": "Restart and update",
+    "none": "You're on the latest version.",
+    "error": "Couldn't check. Check your internet connection.",
+    "idle": "Check GitHub for a new version.",
+    "check": "Check"
+  },
+  "startCheck": {
+    "title": "Required mods are missing",
+    "body": "The server may not start like this. Add the missing mods before starting?",
+    "requiredBy": "Needed by {{names}}",
+    "disabled": "It is disabled, so it will be turned back on",
+    "install": "Add them and start",
+    "installing": "Adding…",
+    "startAnyway": "Start anyway",
+    "failed": "Not found on Modrinth: {{names}}. Add them by hand (from CurseForge, for example)."
+  }
+}

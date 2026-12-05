@@ -1,0 +1,46 @@
+# v0.1.0 のようなタグを push すると、インストーラーを作って GitHub Releases に「下書き」で公開する
+# 下書きを確認してから、GitHub の画面で「Publish release」を押すと一般公開される
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+
+      # --config.publish.provider=github を付けると、インストーラーに app-update.yml が入り、
+      # dist に latest.yml ができる（アプリの自動アップデートが GitHub Releases を見に行けるようになる）。
+      # アップロードは electron-builder に任せない（同時にアップロードして下書きが 2 つできることがあるため）
+      - name: Build installer
+        run: npx electron-vite build && npx electron-builder --win --publish never --config.publish.provider=github
+
+      # 下書きを 1 つだけ作り、必要なファイルをまとめて載せる
+      - name: Create draft release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          version="${TAG#v}"
+          gh release create "$TAG" --draft --verify-tag --title "SabaKan $TAG" \
+            --notes "公開する前に、変更点をここに書いてください。" \
+            "dist/SabaKan-$version-setup.exe" \
+            "dist/SabaKan-$version-setup.exe.blockmap" \
+            dist/latest.yml

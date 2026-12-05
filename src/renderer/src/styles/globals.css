@@ -1,0 +1,186 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * 色はすべてここで決める
+ * アクセントは「サバの背中の青」
+ */
+:root {
+  color-scheme: light;
+  --radius: 0.625rem;
+
+  --background: #f6f7f9;
+  --foreground: #1a1e23;
+  --card: #ffffff;
+  --card-foreground: #1a1e23;
+  --popover: #ffffff;
+  --popover-foreground: #1a1e23;
+  --primary: #1f74c4;
+  --primary-foreground: #ffffff;
+  --primary-soft: #e3eef9;
+  --secondary: #eef1f4;
+  --secondary-foreground: #1a1e23;
+  --muted: #eef1f4;
+  --muted-foreground: #5e6a78;
+  --accent: #e9edf2;
+  --accent-foreground: #1a1e23;
+  --destructive: #dc2626;
+  --success: #15803d;
+  --success-soft: #e3f3e8;
+  --warning: #b45309;
+  --border: #e1e5ea;
+  --input: #d5dae1;
+  --ring: #1f74c4;
+  --console: #f3f5f7;
+
+  --sidebar: #eef1f4;
+  --sidebar-foreground: #1a1e23;
+  --sidebar-primary: #1f74c4;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e2e6eb;
+  --sidebar-accent-foreground: #1a1e23;
+  --sidebar-border: #e1e5ea;
+  --sidebar-ring: #1f74c4;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #111418;
+  --foreground: #e7eaee;
+  --card: #181c22;
+  --card-foreground: #e7eaee;
+  --popover: #1c2128;
+  --popover-foreground: #e7eaee;
+  --primary: #5aa9f0;
+  --primary-foreground: #0b1a2a;
+  --primary-soft: #16273a;
+  --secondary: #1f252d;
+  --secondary-foreground: #e7eaee;
+  --muted: #1f252d;
+  --muted-foreground: #98a3b1;
+  --accent: #232a33;
+  --accent-foreground: #e7eaee;
+  --destructive: #f87171;
+  --success: #4ade80;
+  --success-soft: #14291d;
+  --warning: #fbbf24;
+  --border: #262c34;
+  --input: #2f3640;
+  --ring: #5aa9f0;
+  --console: #0e1115;
+
+  --sidebar: #0c0f12;
+  --sidebar-foreground: #e7eaee;
+  --sidebar-primary: #5aa9f0;
+  --sidebar-primary-foreground: #0b1a2a;
+  --sidebar-accent: #1a1f26;
+  --sidebar-accent-foreground: #e7eaee;
+  --sidebar-border: #1e242b;
+  --sidebar-ring: #5aa9f0;
+}
+
+@theme inline {
+  --font-sans:
+    'Segoe UI Variable Text', 'Segoe UI', 'Yu Gothic UI', 'Meiryo UI', system-ui, sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, 'BIZ UDGothic', monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-console: var(--console);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  /* スクロールバーもテーマの色に合わせる（Windows の標準は白っぽいまま） */
+  html {
+    scrollbar-color: color-mix(in oklab, var(--muted-foreground) 45%, transparent) transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'palt';
+    overflow: hidden;
+    user-select: none;
+  }
+
+  /* 文字を選択・コピーしたい場所だけ選べるようにする */
+  input,
+  textarea,
+  code,
+  .selectable {
+    user-select: text;
+  }
+}
+
+/* ウィンドウをドラッグで動かせる領域（自作タイトルバー） */
+@utility app-drag {
+  -webkit-app-region: drag;
+}
+
+@utility app-no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* 進み具合がわからない処理（Mod ローダーのインストールなど）の動く帯 */
+@keyframes indeterminate {
+  0% {
+    left: -35%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-\[indeterminate_1\.4s_ease-in-out_infinite\] {
+    animation: none;
+    left: 0;
+    width: 100%;
+    opacity: 0.6;
+  }
+}
